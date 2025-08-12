@@ -25,15 +25,18 @@ Uma aplicação web interativa desenvolvida em **Streamlit** para visualização
 ## 🖼️ Capturas de Tela
 
 ### Tela Inicial - Ações Populares
-![Tela Inicial](screenshots/home.png)
+![Tela Inicial](./public/screenshots/home.png)
+
 *Interface inicial mostrando ações populares organizadas por setor*
 
 ### Análise Detalhada de Portfolio
-![Análise de Portfolio](screenshots/portfolio.png)
+![Análise de Portfolio](./public/screenshots/portfolio.png)
+
 *Visualização detalhada com gráfico e análise de performance individual e da carteira*
 
 ### Seleção de Ações
-![Seleção de Ações](screenshots/selection.png)
+![Seleção de Ações](./public/screenshots/selection.png)
+
 *Menu dropdown com todas as ações disponíveis do IBOVESPA*
 
 ## 🛠️ Instalação e Uso
